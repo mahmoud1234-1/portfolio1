@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adham | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+   <nav class="navbar">
+    <h1>My Portfolio</h1>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="WhatsApp Image 2025-11-04 at 20.35.01_44673c3e.jpg" alt="Adham Ahmed Sabry">
+    <div class="hero-text">
+      <h2>Hello, I'm Adham Ahmed Sabry</h2>
+      <h3>Data Analyst</h3>
+      <p style="margin-top:1rem;">
+         I have a strong passion for converting intricate
+ data and equations into clear, actionable insights that empower individuals and businesses to make informed decisions.
+      </p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      I’m Adham Ahmed Sabry, a Junior Data Analyst
+ with a strong interest in Artificial Intelligence,
+ passionate about learning and transforming
+ complex data into clear, practical insights that
+ support better decision-making for individuals
+ and businesses. I have hands-on experience
+ with tools such as Python, SQL, Excel, Tableau,
+ and Power BI, and I’m eager to keep
+ developing my skills while delivering valuable
+ solutions that contribute to growth and
+ improved performance.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Data Analysis</h3>
+        <p>Analyzing data using Excel, SQL, and Python.
+ Extracting actionable insights to support decision-making.</p>
+      </div>
+      <div class="card">
+        <h3>Data Cleaning & Preparation</h3>
+        <p>Handling raw data by removing missing values and
+ duplicates. Preparing data to be ready for analysis or modeling.</p>
+      </div>
+      <div class="card">
+        <h3>Data Visualization & Reporting</h3>
+        <p>Designing professional dashboards with Power BI
+ and Tableau. Creating interactive reports, tables, and clear visual
+ charts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Python</h3>
+      <p>Data analysis, cleaning, and visualization using Pandas, NumPy, and Matplotlib.</p>
+    </div>
+    <div class="card">
+      <h3>SQL</h3>
+      <p>Extracting, cleaning, and analyzing data from databases efficiently.</p>
+    </div>
+    <div class="card">
+      <h3>Excel</h3>
+      <p>Advanced formulas, PivotTables, and automated dashboards for business insights.</p>
+    </div>
+    <div class="card">
+      <h3>Power BI & Tableau</h3>
+      <p>Building interactive dashboards and reports for visual storytelling.</p>
+    </div>
+  </div>
+</section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Project One</h3>
+        <img src="pr1.jpg" alt="Project One" style="width:50%; height:auto; border-radius:8px;" >
+        <p>Sales Report For 1Q 2019.</p>
+      </div>
+        <div class="card">
+        <h3>Project Two</h3>
+        <img src="pr2.jpg" alt="Project Two" style="width:50%; height:auto; border-radius:8px;">
+        <p>Sales dashboard.</p>
+        </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact">
+      <p>
+        Email: 
+        <strong>
+          <a href="mailto:adhamsabry1906@gmail.com" style="color:white; text-decoration:none;">
+            adhamsabry1906@gmail.com
+          </a>
+        </strong>
+      </p>
+      <p>
+        Phone: 
+        <strong>
+          <a href="tel:+201080453701" style="color:white; text-decoration:none;">
+            01080453701
+          </a>
+        </strong>
+      </p>
+      <div style="margin-top:1rem;">
+        <a href="#" 
+           target="_blank" 
+           style="margin-right:15px; color:#0a66c2; font-size:24px;">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://wa.me/201080453701" target="_blank" style="color:#25D366; font-size:24px;">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Adham Ahmed Sabry | All Rights Reserved</p>
+  </footer>
+
+  <script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+  </script>
+
+</body>
+</html>
